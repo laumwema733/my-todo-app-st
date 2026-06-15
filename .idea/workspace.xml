@@ -4,9 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="26c24d97-58ba-4d33-9ecd-4457dc6cf609" name="Changes" comment="implement Add new item to the list">
-      <change beforePath="$PROJECT_DIR$/todos.txt" beforeDir="false" afterPath="$PROJECT_DIR$/todos.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/web.py" beforeDir="false" afterPath="$PROJECT_DIR$/web.py" afterDir="false" />
+    <list default="true" id="26c24d97-58ba-4d33-9ecd-4457dc6cf609" name="Changes" comment="implement complete task on the project and creating requirements.txt file">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -23,6 +22,12 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/laumwema733/my-todo-app-st.git",
+    "accountId": "fe0cf3ea-0acd-400c-95be-7b76d904bd69"
+  }
+}]]></component>
   <component name="ProjectColorInfo"><![CDATA[{
   "associatedIndex": 5
 }]]></component>
@@ -139,12 +144,29 @@
       <option name="project" value="LOCAL" />
       <updated>1781531444156</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="implement complete task on the project and creating requirements.txt file">
+      <option name="closed" value="true" />
+      <created>1781532907398</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1781532907398</updated>
+    </task>
+    <task id="LOCAL-00005" summary="implement complete task on the project and creating requirements.txt file">
+      <option name="closed" value="true" />
+      <created>1781532962871</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1781532962871</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="complete building the frontend" />
     <MESSAGE value="implement Add new item to the list" />
-    <option name="LAST_COMMIT_MESSAGE" value="implement Add new item to the list" />
+    <MESSAGE value="implement complete task on the project and creating requirements.txt file" />
+    <option name="LAST_COMMIT_MESSAGE" value="implement complete task on the project and creating requirements.txt file" />
   </component>
 </project>
