@@ -30,5 +30,5 @@ for index,item in enumerate(todos):
 
 st.text_input(label='',key='new_todo',placeholder='Enter new todo', on_change= add_todo)
 
-session_state
-print('hello')
+# session_state
+# print('hello')
