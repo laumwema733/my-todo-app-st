@@ -4,10 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="26c24d97-58ba-4d33-9ecd-4457dc6cf609" name="Changes" comment="complete building the frontend">
-      <change beforePath="$PROJECT_DIR$/add.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/complete.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/gui.py" beforeDir="false" />
+    <list default="true" id="26c24d97-58ba-4d33-9ecd-4457dc6cf609" name="Changes" comment="implement Add new item to the list">
       <change beforePath="$PROJECT_DIR$/todos.txt" beforeDir="false" afterPath="$PROJECT_DIR$/todos.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/web.py" beforeDir="false" afterPath="$PROJECT_DIR$/web.py" afterDir="false" />
     </list>
@@ -134,11 +131,20 @@
       <option name="project" value="LOCAL" />
       <updated>1781525350712</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="implement Add new item to the list">
+      <option name="closed" value="true" />
+      <created>1781531444156</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1781531444156</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="complete building the frontend" />
-    <option name="LAST_COMMIT_MESSAGE" value="complete building the frontend" />
+    <MESSAGE value="implement Add new item to the list" />
+    <option name="LAST_COMMIT_MESSAGE" value="implement Add new item to the list" />
   </component>
 </project>
